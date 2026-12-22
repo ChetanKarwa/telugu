@@ -1,5 +1,5 @@
 // Keeps the app and its audio on the phone so it opens and plays with no internet.
-const SHELL = "shell-fbf0ee7cc7", AUDIO = "audio-1", FONTS = "fonts-1";
+const SHELL = "shell-cba4b1490d", AUDIO = "audio-1", FONTS = "fonts-1";
 const FILES = ["./", "app.js", "clip.js", "style.css", "manifest.webmanifest", "icon.png", "phrases.json", "config.json"];
 
 self.addEventListener("install", (e) => e.waitUntil(caches.open(SHELL).then((c) => c.addAll(FILES)).then(() => self.skipWaiting())));
