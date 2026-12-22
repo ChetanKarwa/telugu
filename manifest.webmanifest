@@ -1,0 +1,2 @@
+{ "name": "Telugu for the parents", "short_name": "Telugu", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#0b6680", "theme_color": "#0b6680",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }] }
